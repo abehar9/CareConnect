@@ -1,0 +1,11 @@
+module CareConnect
+export 254.254
+typeinfo appCareConnect.qmltypes
+prefer :/qt/qml/CareConnect/
+Main 254.0 Main.qml
+MissionsView 254.0 MissionsView.qml
+MissionDetailDialog 254.0 MissionDetailDialog.qml
+SocialMessagesView 254.0 SocialMessagesView.qml
+ProfileView 254.0 ProfileView.qml
+depends QtQuick
+

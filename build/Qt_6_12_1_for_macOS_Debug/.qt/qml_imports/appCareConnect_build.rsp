@@ -1,0 +1,14 @@
+-rootPath
+/Users/martiniani/Desktop/IHM/CareConnect
+-cmake-output
+-output-file
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/qml_imports/appCareConnect_build.cmake
+-importPath
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug
+-importPath
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/CareConnect
+-importPath
+/Users/martiniani/Qt/6.12.1/macos/qml
+-qrcFiles
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/qmake_CareConnect.qrc
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/appCareConnect_raw_qml_0.qrc

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/CareConnect">
+    <file alias="qmldir">/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/CareConnect/qmldir</file>
+  </qresource>
+</RCC>
+

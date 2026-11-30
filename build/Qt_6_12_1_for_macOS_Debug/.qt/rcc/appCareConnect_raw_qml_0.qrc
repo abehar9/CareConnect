@@ -1,0 +1,10 @@
+<RCC>
+  <qresource prefix="/qt/qml/CareConnect/">
+    <file alias="Main.qml">/Users/martiniani/Desktop/IHM/CareConnect/Main.qml</file>
+    <file alias="MissionsView.qml">/Users/martiniani/Desktop/IHM/CareConnect/MissionsView.qml</file>
+    <file alias="MissionDetailDialog.qml">/Users/martiniani/Desktop/IHM/CareConnect/MissionDetailDialog.qml</file>
+    <file alias="SocialMessagesView.qml">/Users/martiniani/Desktop/IHM/CareConnect/SocialMessagesView.qml</file>
+    <file alias="ProfileView.qml">/Users/martiniani/Desktop/IHM/CareConnect/ProfileView.qml</file>
+  </qresource>
+</RCC>
+
