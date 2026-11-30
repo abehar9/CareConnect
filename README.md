@@ -92,4 +92,4 @@ cd CareConnect
 
 ## 5. Auteurs
 
-* **[BEHAR-YUTKEWICH Andrea, MARTINIANI Anesie** – Groupe/ Parcours [MASTER MIASHS]
+* **BEHAR-YUTKEWICH Andrea, MARTINIANI Anesie** – MASTER MIASHS
