@@ -1,4 +1,4 @@
-# Projet IHM - [Nom de votre application]
+# Projet IHM - CareConnect
 
 Ce dépôt contient le code source de l'application développée dans le cadre du cours d'**Interfaces Homme-Machine (IHM)** à l'aide du framework **Qt** et de l'IDE **Qt Creator**.
 
@@ -57,10 +57,9 @@ Rendez-vous dans votre dossier de téléchargements et lancez le fichier récup�
 Ouvrez un terminal (ou votre client Git habituel) et clonez ce dépôt sur votre ordinateur :
 
 ```bash
-git clone <URL_DU_DEPOT_GIT>
-cd <NOM_DU_DOSSIER_DU_PROJET>
+git clone https://github.com/abehar9/CareConnect
+cd CareConnect
 ```
-*(Pensez à remplacer `<URL_DU_DEPOT_GIT>` par le lien exact de ce dépôt).*
 
 ---
 
@@ -76,21 +75,21 @@ cd <NOM_DU_DOSSIER_DU_PROJET>
 
 ## 4. Présentation et fonctionnalités de l'application
 
-*(À compléter selon votre application)*
+
 
 ### Objectif
-Décrivez ici brièvement le but de votre application (ex. : *Cette application permet de gérer...*).
+
 
 ### Fonctionnalités principales
-* **Fonctionnalité 1 :** Description rapide (ex. *Création et édition d'éléments via une interface intuitive*).
-* **Fonctionnalité 2 :** Description rapide (ex. *Raccourcis clavier et gestion des erreurs utilisateur*).
-* **Fonctionnalité 3 :** Description rapide (ex. *Sauvegarde et chargement des données*).
+* **Fonctionnalité 1 :** Description rapide
+* **Fonctionnalité 2 :** Description rapide 
+* **Fonctionnalité 3 :** Description rapide 
 
 ### Choix ergonomiques (IHM)
-* Mentionnez ici 2 ou 3 choix d'interface importants (ex. *Respect de la loi de Fitts pour les boutons principaux, retours visuels immédiats lors des actions, cohérence des couleurs et de la navigation*).
+
 
 ---
 
 ## 5. Auteurs
 
-* **[Votre Prénom NOM]** – Groupe / Parcours [Votre groupe]
+* **[BEHAR-YUTKEWICH Andrea, MARTINIANI Anesie** – Groupe/ Parcours [MASTER MIASHS]
