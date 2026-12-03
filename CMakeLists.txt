@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Qt6 REQUIRED COMPONENTS Quick)
 
-qt_standard_project_setup(REQUIRES 6.10)
+qt_standard_project_setup(REQUIRES 6.4)
 
 # Content of downloaded design from Figma to Qt or similar
 if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/importedcontent/CMakeLists.txt")
@@ -17,14 +17,23 @@ qt_add_executable(appCareConnect
     main.cpp
 )
 
+set_target_properties(appCareConnect PROPERTIES AUTORCC ON)
+
+target_sources(appCareConnect
+    PRIVATE
+        images.qrc
+)
+
 qt_add_qml_module(appCareConnect
     URI CareConnect
+    VERSION 1.0
     QML_FILES
     Main.qml
     MissionsView.qml
     MissionDetailDialog.qml
     SocialMessagesView.qml
     ProfileView.qml
+    RESOURCES images/logo_careconnect.png
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.

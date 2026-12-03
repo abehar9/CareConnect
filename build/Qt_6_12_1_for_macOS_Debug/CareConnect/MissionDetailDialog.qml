@@ -73,7 +73,7 @@ Dialog {
                 anchors.margins: 8
                 spacing: 6
                 Text {
-                    text: "⚠️ Candidature bloquée : attestation RCP manquante dans votre profil."
+                    text: "Candidature bloquée : attestation RCP manquante dans votre profil."
                     color: "#B91C1C"
                     font.pixelSize: 12
                     font.bold: true
@@ -93,7 +93,7 @@ Dialog {
             enabled: dialog.documentsComplete
             text: (dialog.currentItem && dialog.currentItem.applied)
                   ? "Annuler ma candidature"
-                  : "⚡ Postuler en 1 clic (Profil pré-validé)"
+                  : "Postuler en 1 clic (Profil pré-validé)"
 
             onClicked: {
                 if (dialog.currentItem) {

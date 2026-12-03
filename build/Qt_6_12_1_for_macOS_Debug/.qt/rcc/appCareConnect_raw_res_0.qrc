@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/CareConnect/">
+    <file alias="images/logo_careconnect.png">/Users/martiniani/Desktop/IHM/CareConnect/images/logo_careconnect.png</file>
+  </qresource>
+</RCC>
+

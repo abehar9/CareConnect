@@ -110,34 +110,32 @@ ApplicationWindow {
                 // --- Logo ---
                 Image {
                     id: appLogo
-                    source: "/Users/martiniani/Desktop/IHM/CareConnect/logo_careconnect.png"
+                    source: "images/logo_careconnect.png"
 
-                    // Ajustements pour l'affichage
-                    Layout.preferredWidth: 48  // Taille du logo dans l'en-tête
-                    Layout.preferredHeight: 48 // Taille du logo dans l'en-tête
-                    fillMode: Image.PreserveAspectFit // Garde les proportions de l'image
-                    smooth: true // Pour un affichage de meilleure qualité
+                    Layout.preferredWidth: 200
+                    Layout.preferredHeight: 48
+                    fillMode: Image.PreserveAspectFit
+                    smooth: true
 
-                    // Optionnel : Un petit espacement à droite du logo
                     Layout.rightMargin: 10
                 }
                 // --- FIN DU REMPLACEMENT ---
 
                 ColumnLayout {
                     spacing: 2
-                    // --- Optionnel : Tu peux garder le texte "CareConnect" ou l'enlever ---
-                    // Si tu enlèves le texte, ajuste Layout.fillWidth de l'Item spacer
-                    Text {
+
+                   /* Text {
                         text: "CareConnect" // Ou supprime cette ligne si le logo suffit
                         color: "white"
                         font.pixelSize: 20
                         font.bold: true
                     }
+
                     Text {
                         text: isAvailable ? "● Disponible pour missions Flash" : "○ Indisponible"
                         color: isAvailable ? "#7CE8B5" : "#CBD5E1"
                         font.pixelSize: 12
-                    }
+                     }*/
                 }
 
                 Item { Layout.fillWidth: true }

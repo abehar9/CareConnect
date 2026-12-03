@@ -1,0 +1,241 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-78908089d695a435a8ff.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CareConnect",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-ac898f368ef29c550db4.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-4cd6bf62b259000ad42d.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-e121163581f37f242985.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-613ef1e28f1a65f5d413.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-fc6b8f68ac6f8d7937e3.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect-Debug-92b9f483b1f0d140a154.json",
+					"name" : "appCareConnect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_autogen-Debug-75eb6ca637dc6d770a6e.json",
+					"name" : "appCareConnect_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_autogen_timestamp_deps-Debug-d9f8881cb9f5cfe6a552.json",
+					"name" : "appCareConnect_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_copy_qml-Debug-730f6bab128bfa1c025d.json",
+					"name" : "appCareConnect_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_copy_res-Debug-e8766e6dc6882b4760e9.json",
+					"name" : "appCareConnect_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmlimportscan-Debug-e6c8ff05daf93afd65ef.json",
+					"name" : "appCareConnect_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmllint-Debug-647b9888f683a1ae6b99.json",
+					"name" : "appCareConnect_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmllint_json-Debug-eeb0d56c55728016db5f.json",
+					"name" : "appCareConnect_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmllint_module-Debug-bc99ff7e5ee7a019dd50.json",
+					"name" : "appCareConnect_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmlpreview::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmlpreview-Debug-32ab183f6a833d140036.json",
+					"name" : "appCareConnect_qmlpreview",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCareConnect_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCareConnect_qmltyperegistration-Debug-fd667b4472fd69b92183.json",
+					"name" : "appCareConnect_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-22f52ff529ece1f201ef.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-dda766b3ba315cb5806b.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_finalqtconf_appCareConnect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_finalqtconf_appCareConnect-Debug-48108e1ab26a87b98ce0.json",
+					"name" : "generate_finalqtconf_appCareConnect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-effd66a4861cb9e554bb.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appCareConnect_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appCareConnect_aotstats_target-Debug-55a5113e635688a8d1ae.json",
+					"name" : "module_appCareConnect_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug",
+		"source" : "/Users/martiniani/Desktop/IHM/CareConnect"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

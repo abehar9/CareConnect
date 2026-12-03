@@ -91,7 +91,7 @@ Item {
                                 Text {
                                     id: urgTxt
                                     anchors.centerIn: parent
-                                    text: model.urgency === "CRITIQUE" ? "🔥 URGENCE CRITIQUE" : "⚡ RENFORT"
+                                    text: model.urgency === "CRITIQUE" ? "URGENCE CRITIQUE" : " RENFORT"
                                     font.pixelSize: 11
                                     font.bold: true
                                     color: model.urgency === "CRITIQUE" ? "#B91C1C" : "#B45309"

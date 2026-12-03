@@ -2,8 +2,10 @@
 /Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/qmake_CareConnect.qrc
 --resource
 /Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/appCareConnect_raw_qml_0.qrc
-/qt/qml/CareConnect/Main.qml
-/qt/qml/CareConnect/MissionsView.qml
-/qt/qml/CareConnect/MissionDetailDialog.qml
-/qt/qml/CareConnect/SocialMessagesView.qml
-/qt/qml/CareConnect/ProfileView.qml
+--resource
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/appCareConnect_raw_res_0.qrc
+/CareConnect/Main.qml
+/CareConnect/MissionsView.qml
+/CareConnect/MissionDetailDialog.qml
+/CareConnect/SocialMessagesView.qml
+/CareConnect/ProfileView.qml

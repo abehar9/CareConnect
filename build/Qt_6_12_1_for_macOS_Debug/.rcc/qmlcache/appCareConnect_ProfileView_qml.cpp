@@ -1,4 +1,4 @@
-// /qt/qml/CareConnect/ProfileView.qml
+// /CareConnect/ProfileView.qml
 #include <QtQml/qqmlprivate.h>
 #include <QtCore/qhash.h>
 #include <QtCore/qdatetime.h>
@@ -18,7 +18,7 @@
 #include <type_traits>
 
 namespace QmlCacheGeneratedCode {
-namespace _qt_qml_CareConnect_ProfileView_qml {
+namespace _0x5f_CareConnect_ProfileView_qml {
 QQmlPrivate::AOTLookupValidation::LookupSignatures expectedLookupSignatures()
 {
     using namespace Qt::StringLiterals;

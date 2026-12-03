@@ -5,7 +5,7 @@
 #include <QtCore/qstring.h>
 
 namespace QmlCacheGeneratedCode {
-namespace _qt_qml_CareConnect_Main_qml { 
+namespace _0x5f_CareConnect_Main_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -13,7 +13,7 @@ namespace _qt_qml_CareConnect_Main_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
-namespace _qt_qml_CareConnect_MissionsView_qml { 
+namespace _0x5f_CareConnect_MissionsView_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -21,7 +21,7 @@ namespace _qt_qml_CareConnect_MissionsView_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
-namespace _qt_qml_CareConnect_MissionDetailDialog_qml { 
+namespace _0x5f_CareConnect_MissionDetailDialog_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -29,7 +29,7 @@ namespace _qt_qml_CareConnect_MissionDetailDialog_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
-namespace _qt_qml_CareConnect_SocialMessagesView_qml { 
+namespace _0x5f_CareConnect_SocialMessagesView_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -37,7 +37,7 @@ namespace _qt_qml_CareConnect_SocialMessagesView_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], &validateLookupSignatures
     };
 }
-namespace _qt_qml_CareConnect_ProfileView_qml { 
+namespace _0x5f_CareConnect_ProfileView_qml { 
     extern bool validateLookupSignatures(QQmlEngine *engine, QV4::CompiledData::CompilationUnit *cu);
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -59,11 +59,11 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 
 
 Registry::Registry() {
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/CareConnect/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_CareConnect_Main_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/CareConnect/MissionsView.qml"), &QmlCacheGeneratedCode::_qt_qml_CareConnect_MissionsView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/CareConnect/MissionDetailDialog.qml"), &QmlCacheGeneratedCode::_qt_qml_CareConnect_MissionDetailDialog_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/CareConnect/SocialMessagesView.qml"), &QmlCacheGeneratedCode::_qt_qml_CareConnect_SocialMessagesView_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/CareConnect/ProfileView.qml"), &QmlCacheGeneratedCode::_qt_qml_CareConnect_ProfileView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/CareConnect/Main.qml"), &QmlCacheGeneratedCode::_0x5f_CareConnect_Main_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/CareConnect/MissionsView.qml"), &QmlCacheGeneratedCode::_0x5f_CareConnect_MissionsView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/CareConnect/MissionDetailDialog.qml"), &QmlCacheGeneratedCode::_0x5f_CareConnect_MissionDetailDialog_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/CareConnect/SocialMessagesView.qml"), &QmlCacheGeneratedCode::_0x5f_CareConnect_SocialMessagesView_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/CareConnect/ProfileView.qml"), &QmlCacheGeneratedCode::_0x5f_CareConnect_ProfileView_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

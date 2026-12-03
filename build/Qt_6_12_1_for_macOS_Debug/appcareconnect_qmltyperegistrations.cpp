@@ -16,10 +16,9 @@
 #endif
 Q_QMLTYPE_EXPORT void qml_register_types_CareConnect()
 {
-    qmlRegisterModule("CareConnect", 254, 0);
     QT_WARNING_PUSH QT_WARNING_DISABLE_DEPRECATED
     QT_WARNING_POP
-    qmlRegisterModule("CareConnect", 254, 254);
+    qmlRegisterModule("CareConnect", 1, 0);
 }
 
 static const QQmlModuleRegistration careConnectRegistration("CareConnect", qml_register_types_CareConnect);

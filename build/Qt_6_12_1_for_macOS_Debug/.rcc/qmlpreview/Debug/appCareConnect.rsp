@@ -3,4 +3,6 @@
 /Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/qmake_CareConnect.qrc
 --resource
 /Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/appCareConnect_raw_qml_0.qrc
+--resource
+/Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/.qt/rcc/appCareConnect_raw_res_0.qrc
 /Users/martiniani/Desktop/IHM/CareConnect/build/Qt_6_12_1_for_macOS_Debug/appCareConnect.app/Contents/MacOS/appCareConnect
