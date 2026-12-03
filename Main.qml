@@ -99,47 +99,65 @@ ApplicationWindow {
 
     // --- En-tête commun (Cohérence visuelle & Guidage) ---
     header: Rectangle {
-        height: 64
-        color: "#0F4C81"
+            height: 64
+            color: "#0F4C81"
 
-        RowLayout {
-            anchors.fill: parent
-            anchors.leftMargin: 16
-            anchors.rightMargin: 16
+            RowLayout {
+                anchors.fill: parent
+                anchors.leftMargin: 16
+                anchors.rightMargin: 16
 
-            ColumnLayout {
-                spacing: 2
-                Text {
-                    text: "CareConnect"
-                    color: "white"
-                    font.pixelSize: 20
-                    font.bold: true
+                // --- Logo ---
+                Image {
+                    id: appLogo
+                    source: "/Users/martiniani/Desktop/IHM/CareConnect/logo_careconnect.png"
+
+                    // Ajustements pour l'affichage
+                    Layout.preferredWidth: 48  // Taille du logo dans l'en-tête
+                    Layout.preferredHeight: 48 // Taille du logo dans l'en-tête
+                    fillMode: Image.PreserveAspectFit // Garde les proportions de l'image
+                    smooth: true // Pour un affichage de meilleure qualité
+
+                    // Optionnel : Un petit espacement à droite du logo
+                    Layout.rightMargin: 10
                 }
-                Text {
-                    text: isAvailable ? "● Disponible pour missions Flash" : "○ Indisponible"
-                    color: isAvailable ? "#7CE8B5" : "#CBD5E1"
-                    font.pixelSize: 12
+                // --- FIN DU REMPLACEMENT ---
+
+                ColumnLayout {
+                    spacing: 2
+                    // --- Optionnel : Tu peux garder le texte "CareConnect" ou l'enlever ---
+                    // Si tu enlèves le texte, ajuste Layout.fillWidth de l'Item spacer
+                    Text {
+                        text: "CareConnect" // Ou supprime cette ligne si le logo suffit
+                        color: "white"
+                        font.pixelSize: 20
+                        font.bold: true
+                    }
+                    Text {
+                        text: isAvailable ? "● Disponible pour missions Flash" : "○ Indisponible"
+                        color: isAvailable ? "#7CE8B5" : "#CBD5E1"
+                        font.pixelSize: 12
+                    }
                 }
-            }
 
-            Item { Layout.fillWidth: true }
+                Item { Layout.fillWidth: true }
 
-            Rectangle {
-                radius: 12
-                color: "#1E6091"
-                implicitWidth: badgeText.implicitWidth + 16
-                implicitHeight: 28
-                Text {
-                    id: badgeText
-                    anchors.centerIn: parent
-                    text: "RPPS Vérifié"
-                    color: "white"
-                    font.pixelSize: 12
-                    font.bold: true
+                Rectangle {
+                    radius: 12
+                    color: "#1E6091"
+                    implicitWidth: badgeText.implicitWidth + 16
+                    implicitHeight: 28
+                    Text {
+                        id: badgeText
+                        anchors.centerIn: parent
+                        text: "RPPS Vérifié"
+                        color: "white"
+                        font.pixelSize: 12
+                        font.bold: true
+                    }
                 }
             }
         }
-    }
 
     // --- Contenu principal ---
     StackLayout {

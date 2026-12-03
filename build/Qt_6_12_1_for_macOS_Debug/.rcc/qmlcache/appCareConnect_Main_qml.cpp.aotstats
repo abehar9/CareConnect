@@ -7,42 +7,50 @@
                     "entries": [
                         {
                             "codegenResult": 0,
-                            "column": 27,
+                            "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
                             "line": 106,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 27,
+                            "codegenResult": 0,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 119,
-                            "message": "Cannot access value for name isAvailable"
+                            "functionName": "fillMode",
+                            "line": 118,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 28,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
-                            "line": 120,
+                            "functionName": "text",
+                            "line": 137,
                             "message": "Cannot access value for name isAvailable"
                         },
                         {
                             "codegenResult": 2,
                             "column": 32,
                             "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 138,
+                            "message": "Cannot access value for name isAvailable"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
                             "functionName": "implicitWidth",
-                            "line": 130,
+                            "line": 148,
                             "message": "Cannot access value for name badgeText"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 134,
+                            "line": 152,
                             "message": ""
                         },
                         {
@@ -50,7 +58,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "currentIndex",
-                            "line": 147,
+                            "line": 165,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -58,7 +66,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 146,
+                            "line": 164,
                             "message": ""
                         },
                         {
@@ -66,7 +74,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "missions",
-                            "line": 150,
+                            "line": 168,
                             "message": ""
                         },
                         {
@@ -74,7 +82,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onOpenMission",
-                            "line": 151,
+                            "line": 169,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -82,7 +90,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onOpenMission",
-                            "line": 151,
+                            "line": 169,
                             "message": ""
                         },
                         {
@@ -90,7 +98,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "posts",
-                            "line": 158,
+                            "line": 176,
                             "message": ""
                         },
                         {
@@ -98,7 +106,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "messages",
-                            "line": 159,
+                            "line": 177,
                             "message": ""
                         },
                         {
@@ -106,7 +114,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "userName",
-                            "line": 163,
+                            "line": 181,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -114,7 +122,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "userRole",
-                            "line": 164,
+                            "line": 182,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -122,7 +130,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "userRpps",
-                            "line": 165,
+                            "line": 183,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -130,7 +138,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "isAvailable",
-                            "line": 166,
+                            "line": 184,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -138,7 +146,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "documentsComplete",
-                            "line": 167,
+                            "line": 185,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -146,7 +154,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onToggleAvailable",
-                            "line": 168,
+                            "line": 186,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -154,7 +162,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onToggleAvailable",
-                            "line": 168,
+                            "line": 186,
                             "message": ""
                         },
                         {
@@ -162,7 +170,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onToggleDocuments",
-                            "line": 169,
+                            "line": 187,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -170,7 +178,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onToggleDocuments",
-                            "line": 169,
+                            "line": 187,
                             "message": ""
                         },
                         {
@@ -178,7 +186,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "missions",
-                            "line": 176,
+                            "line": 194,
                             "message": ""
                         },
                         {
@@ -186,7 +194,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "missionIndex",
-                            "line": 177,
+                            "line": 195,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -194,7 +202,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "documentsComplete",
-                            "line": 178,
+                            "line": 196,
                             "message": "Cannot retrieve a non-object type by ID: window"
                         },
                         {
@@ -202,7 +210,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onGoToProfile",
-                            "line": 179,
+                            "line": 197,
                             "message": "Cannot retrieve a non-object type by ID: detailDialog"
                         },
                         {
@@ -210,7 +218,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 193,
+                            "line": 211,
                             "message": ""
                         },
                         {
@@ -218,7 +226,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 197,
+                            "line": 215,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -226,7 +234,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 206,
+                            "line": 224,
                             "message": "Cannot access value for name window"
                         },
                         {
@@ -234,7 +242,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 209,
+                            "line": 227,
                             "message": ""
                         },
                         {
@@ -242,7 +250,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 213,
+                            "line": 231,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -250,7 +258,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 212,
+                            "line": 230,
                             "message": ""
                         },
                         {
@@ -258,7 +266,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 218,
+                            "line": 236,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -266,7 +274,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 221,
+                            "line": 239,
                             "message": "Cannot access value for name window"
                         },
                         {
@@ -274,7 +282,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "alignment",
-                            "line": 217,
+                            "line": 235,
                             "message": ""
                         },
                         {
@@ -282,7 +290,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "bold",
-                            "line": 220,
+                            "line": 238,
                             "message": "Cannot access value for name window"
                         },
                         {
@@ -290,7 +298,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 227,
+                            "line": 245,
                             "message": "Cannot access value for name window"
                         },
                         {
@@ -298,7 +306,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 226,
+                            "line": 244,
                             "message": ""
                         }
                     ],

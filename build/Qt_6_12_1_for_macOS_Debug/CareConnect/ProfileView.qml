@@ -83,7 +83,6 @@ Item {
                 }
 
                 Text {
-                    text: "Astuce démo : désactivez le dossier justificatif ci-dessus puis tentez de postuler à une mission pour montrer la prévention d'erreurs au professeur."
                     font.pixelSize: 12
                     color: "#64748B"
                     wrapMode: Text.WordWrap
